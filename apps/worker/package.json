@@ -17,10 +17,10 @@
 		"@ekra/storage": "workspace:*",
 		"@t3-oss/env-core": "^0.13.11",
 		"drizzle-orm": "1.0.0-rc.5",
-		"evlog": "^2.34.0",
+		"evlog": "^2.37.1",
 		"zod": "^4.6.7"
 	},
 	"devDependencies": {
-		"@types/node": "^26.6.6"
+		"@types/node": "^26.6.11"
 	}
 }
