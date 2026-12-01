@@ -22,7 +22,7 @@ services:
       retries: 10
 
   seaweedfs:
-    image: chrislusf/seaweedfs:4.51
+    image: chrislusf/seaweedfs:4.55
     restart: unless-stopped
     # One process runs master, volume, filer and the S3 gateway.
     command: server -dir=/data -s3 -s3.port=8333

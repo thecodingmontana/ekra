@@ -27,7 +27,7 @@ services:
       retries: 20
 
   seaweedfs:
-    image: chrislusf/seaweedfs:4.51
+    image: chrislusf/seaweedfs:4.55
     restart: unless-stopped
     command: server -dir=/data -s3 -s3.port=8333
     environment:
